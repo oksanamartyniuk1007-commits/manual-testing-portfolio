@@ -18,6 +18,7 @@ The same application is covered by my automated suite: [qa-portfolio-playwright]
 | [Bug reports](bug-reports.md) | 14 bugs I found and reproduced, with steps, expected/actual results, severity, priority and screenshots |
 | [Test summary report](test-summary-report.md) | Results, defect statistics, quality assessment, recommendations |
 | [screenshots/](screenshots/) | Evidence attached to the bug reports |
+| [training-projects/](training-projects/) | Earlier QA course work: test plan for a streaming web & mobile app (Joyn.de), JPetStore bug reports, HR form checklist, test design techniques |
 
 ## Results at a glance
 
