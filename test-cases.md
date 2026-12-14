@@ -2,7 +2,7 @@
 
 Executed on 2026-12-14 · Chrome desktop · Author: Oksana Martyniuk
 
-**32 test cases · 19 passed · 13 failed.** Also available as [CSV](test-cases.csv) for import into Excel, Google Sheets or TestRail.
+**32 test cases · 19 passed · 13 failed.** Also available as [CSV](test-cases.csv) for import into Excel, Google Sheets or a test management tool.
 
 The column **Automated** links to the Playwright test that covers the case in my [automation portfolio](https://github.com/oksanamartyniuk1007-commits/qa-portfolio-playwright).
 

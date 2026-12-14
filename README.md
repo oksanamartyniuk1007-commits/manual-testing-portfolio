@@ -14,7 +14,7 @@ The same application is covered by my automated suite: [qa-portfolio-playwright]
 |---|---|
 | [Test plan](test-plan.md) | Scope, approach, environments, entry/exit criteria, risks |
 | [Checklist](checklist.md) | Quick smoke & regression checklist (45 checks) |
-| [Test cases](test-cases.md) | 32 test cases: positive, negative, boundary, UI; also as [CSV](test-cases.csv) for Excel / Google Sheets / TestRail import |
+| [Test cases](test-cases.md) | 32 test cases: positive, negative, boundary, UI; also as [CSV](test-cases.csv) for Excel / Google Sheets / test management tools |
 | [Bug reports](bug-reports.md) | 14 bugs I found and reproduced, with steps, expected/actual results, severity, priority and screenshots |
 | [Test summary report](test-summary-report.md) | Results, defect statistics, quality assessment, recommendations |
 | [screenshots/](screenshots/) | Evidence attached to the bug reports |
@@ -39,7 +39,7 @@ The same application is covered by my automated suite: [qa-portfolio-playwright]
 
 ## Tools
 
-Chrome DevTools · Jira-style bug format · Google Sheets / Excel · TestRail-compatible CSV · Playwright (for evidence and regression)
+Chrome DevTools · Jira-style bug format · Google Sheets / Excel · CSV · Playwright (for evidence and regression)
 
 ## Other portfolios
 
@@ -48,4 +48,5 @@ Chrome DevTools · Jira-style bug format · Google Sheets / Excel · TestRail-co
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/oksana-martyniuk)
+- LinkedIn: [oksana-martyniuk-qa](https://www.linkedin.com/in/oksana-martyniuk-qa/)
+- Email: oksanamartyniuk1007@gmail.com
